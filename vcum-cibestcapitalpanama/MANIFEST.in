@@ -1,0 +1,4 @@
+include src/vcum_cibestcapitalpanama/static/*.json
+include src/vcum_cibestcapitalpanama/static/sql/ExtractTransformLoad/*.sql
+include versioneer.py
+include src/vcum_cibestcapitalpanama/_version.py

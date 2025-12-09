@@ -1,0 +1,15 @@
+{
+    "global"               : {
+        "dsn"      : "impala-virtual-prd",
+        "parametros_lz"       : {
+            "prefijo"            : "cibcapan_",
+            "zona_procesamiento" : "proceso_cumplimiento",
+            "in_oozie"           : "resultados.reporte_flujos_oozie"
+        }    
+    },
+    "ExtractTransformLoad" : {
+        "tareas"                : [
+            {"nombre" : "ejecutar_modulos"            , "kwargs" : []}
+        ]
+    }
+}
